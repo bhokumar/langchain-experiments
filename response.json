@@ -1,0 +1,128 @@
+{
+  "messages": [
+    {
+      "_type": "SystemMessage",
+      "content": "You are a helpful assistant that can search the internet.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "fb9027d1-01a4-4ef8-ae94-eebafc141b05"
+    },
+    {
+      "_type": "HumanMessage",
+      "content": "What is the capital of France?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "4bcdb53f-922e-4e06-b1bc-5c1695d92ec2"
+    },
+    {
+      "_type": "AIMessage",
+      "content": "",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 83,
+          "total_tokens": 99,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "model_provider": "openai",
+        "model_name": "gpt-4-0613",
+        "system_fingerprint": null,
+        "id": "chatcmpl-DDt6QX0RH9yeFCmkX9KsFOfdKMSGO",
+        "service_tier": "default",
+        "finish_reason": "tool_calls",
+        "logprobs": null
+      },
+      "id": "lc_run--019c9f7f-5ac7-73e0-a08a-2202a34a2130-0",
+      "tool_calls": [
+        {
+          "name": "search",
+          "args": {
+            "query": "capital of France"
+          },
+          "id": "call_EE4e1LFBb9tHnfnOOT6yjiZb",
+          "type": "tool_call"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 83,
+        "output_tokens": 16,
+        "total_tokens": 99,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      }
+    },
+    {
+      "_type": "ToolMessage",
+      "content": "Search results for: capital of France",
+      "name": "search",
+      "id": "b15372a9-1dcb-4ec7-9652-7b0175705cc4",
+      "tool_call_id": "call_EE4e1LFBb9tHnfnOOT6yjiZb"
+    },
+    {
+      "_type": "AIMessage",
+      "content": "The capital of France is Paris.",
+      "additional_kwargs": {
+        "refusal": null
+      },
+      "response_metadata": {
+        "token_usage": {
+          "completion_tokens": 8,
+          "prompt_tokens": 110,
+          "total_tokens": 118,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          }
+        },
+        "model_provider": "openai",
+        "model_name": "gpt-4-0613",
+        "system_fingerprint": null,
+        "id": "chatcmpl-DDt6SmAcw3BOERVJTXj0Y5cvnoJ6a",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+      },
+      "id": "lc_run--019c9f7f-648c-74b0-be78-74e9dc586e3a-0",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "input_tokens": 110,
+        "output_tokens": 8,
+        "total_tokens": 118,
+        "input_token_details": {
+          "audio": 0,
+          "cache_read": 0
+        },
+        "output_token_details": {
+          "audio": 0,
+          "reasoning": 0
+        }
+      }
+    }
+  ]
+}
